@@ -23,7 +23,7 @@ Full-cycle ownership by one person: concept → copy (ad script) → final video
 ## Operating Context
 
 - Open to UA Creative / Motion roles, remote. Based in Vilnius, Lithuania.
-- 2019–2026 Nordcurrent, Motion Designer: UA creatives for Cooking Fever (500M+ downloads, 15M MAU) and Airplane Chefs; hook frameworks and A/B tests across US/UK/DE for CPI/ROAS; competitive research in Sensor Tower; node-based AI pipelines.
+- 2019–2026 Nordcurrent, Motion Designer: UA creatives for Cooking Fever (800M+ downloads, 15M MAU) and Airplane Chefs; hook frameworks and A/B tests across US/UK/DE for CPI/ROAS; competitive research in Sensor Tower; node-based AI pipelines.
 - 2012–present self-employed Motion & Graphic Designer; 2009–present DJ / promoter (label work with Tru Thoughts, Brighton).
 - Education: The Atomic Garden, Creative Performance (2026); School of Motion, Animation Bootcamp (2024); freeCodeCamp, Responsive Web Design (2019).
 - Languages: EN full professional, LT native, RU native.
@@ -47,7 +47,7 @@ Full-cycle ownership by one person: concept → copy (ad script) → final video
 
 - 10 ads with posters in `media/`: Cooking Fever (amusement park, AI-generated; fail hook), Pocket Styler (AI-assisted), Cooking Fever Duels, Happy Clinic (AI-assisted), Airplane Chefs (Mexico), Murder by Choice, Murder in the Alps, Sniper Arena, War Sector.
 - Portrait photo (cut-out, `.dev/photo-source.jpg` pipeline), CV PDF `CV_ArtiomSoldatov.pdf`.
-- Facts: 13+ years in creative production; 500M+ downloads on titles worked on; 7 years at Nordcurrent.
+- Facts: 13+ years in creative production; 800M+ downloads on titles worked on; 7 years at Nordcurrent.
 - Absent and not to be invented: per-ad metrics (IPM, CTR, CPI), a showreel, client testimonials, pipeline step frames.
 
 ## Product Principles
