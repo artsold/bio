@@ -25,7 +25,7 @@ Full-cycle ownership by one person: concept → copy (ad script) → final video
 - Open to UA Creative / Motion roles, remote. Based in Vilnius, Lithuania.
 - 2019–2026 Nordcurrent, Motion Designer: UA creatives for Cooking Fever (800M+ downloads, 15M MAU) and Airplane Chefs; hook frameworks and A/B tests across US/UK/DE for CPI/ROAS; competitive research in Sensor Tower; node-based AI pipelines.
 - 2012–present self-employed Motion & Graphic Designer; 2009–present DJ / promoter (label work with Tru Thoughts, Brighton).
-- Education: The Atomic Garden, Creative Performance (2026); School of Motion, Animation Bootcamp (2024); freeCodeCamp, Responsive Web Design (2019).
+- Education: The Atomic Garden, Creative Performance (2026); School of Motion, Animation Bootcamp (2024); freeCodeCamp, Responsive Web Design (2018).
 - Languages: EN full professional, LT native, RU native.
 
 ## Capabilities and Constraints
