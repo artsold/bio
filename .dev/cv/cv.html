@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Artiom Soldatov – CV</title>
 <style>
-  @page { size: A4; margin: 12mm 14mm 10mm; background: #FFFFFF; }
+  @page { size: A4; margin: 11mm 14mm 9mm; background: #FFFFFF; }
   :root {
     --ink: #000000;
     --ink-2: #222222;
@@ -16,21 +16,21 @@
     --mono: 'Liberation Mono', 'DM Mono', monospace;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: var(--mono); color: var(--ink); font-size: 7.2pt; line-height: 1.4; background: #FFFFFF; }
+  body { font-family: var(--mono); color: var(--ink); font-size: 8.4pt; line-height: 1.38; background: #FFFFFF; }
 
   header { display: flex; align-items: center; gap: 6mm; padding-bottom: 4mm; border-bottom: 1.6pt solid var(--rule); }
   .photo { width: 28mm; height: 28mm; border-radius: 50%; object-fit: cover; flex: none; }
   .who { flex: 1; }
   .name { font-family: var(--serif); font-weight: 700; font-size: 24pt; line-height: 1.05; letter-spacing: -0.01em; }
-  .title { font-size: 7.4pt; color: var(--ink-2); margin-top: 2.2mm; letter-spacing: 0.04em; }
-  .status { display: inline-block; margin-top: 2.6mm; font-size: 6.6pt; letter-spacing: 0.1em; text-transform: uppercase; border: 0.7pt solid var(--ink); border-radius: 10pt; padding: 0.6mm 2.6mm 0.6mm 2mm; }
+  .title { font-size: 8.6pt; color: var(--ink-2); margin-top: 2.2mm; letter-spacing: 0.04em; }
+  .status { display: inline-block; margin-top: 2.6mm; font-size: 7.2pt; letter-spacing: 0.06em; text-transform: uppercase; border: 0.7pt solid var(--ink); border-radius: 10pt; padding: 0.6mm 2.6mm 0.6mm 2mm; }
   .status span { width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--ink); display: inline-block; margin-right: 1.6mm; vertical-align: 0.15mm; }
-  .contacts { text-align: right; font-size: 7.4pt; line-height: 1.95; color: var(--ink); }
+  .contacts { text-align: right; font-size: 8.4pt; line-height: 1.75; color: var(--ink); }
   .contacts a { color: var(--ink); text-decoration: none; }
 
   section { margin-top: 3.6mm; }
   .sh { display: flex; align-items: baseline; gap: 2.5mm; padding-bottom: 1.6mm; border-bottom: 0.6pt solid var(--hair); margin-bottom: 2.4mm; }
-  .sh .n { font-size: 6.4pt; color: var(--muted); }
+  .sh .n { font-size: 7.4pt; color: var(--muted); }
   .sh h2 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 12pt; }
 
   .about p { margin-bottom: 1.6mm; color: var(--ink); }
@@ -39,22 +39,27 @@
   .job { display: flex; gap: 6mm; padding: 1.6mm 0; border-bottom: 0.6pt solid var(--hair); }
   .job:last-child { border-bottom: none; }
   .job .meta { width: 33mm; flex: none; }
-  .co { font-size: 6.4pt; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); }
-  .per { font-size: 6.4pt; color: var(--muted); margin-top: 0.8mm; }
-  .role { font-family: var(--serif); font-weight: 700; font-size: 9.6pt; margin-bottom: 1mm; }
+  .co { font-size: 7.4pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); }
+  .per { font-size: 7.6pt; color: var(--muted); margin-top: 0.8mm; }
+  .role { font-family: var(--serif); font-weight: 700; font-size: 10.4pt; margin-bottom: 1mm; }
   .desc { color: var(--ink-2); }
-  .prev { font-size: 6.2pt; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); padding-top: 2mm; }
-  .prev ~ .job { padding: 1.2mm 0; }
-  .prev ~ .job .role { font-size: 8.8pt; margin-bottom: 0.4mm; }
+  .prev { font-size: 7.2pt; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); padding-top: 2mm; }
+  .prev ~ .job { padding: 1mm 0; }
+  .desc ul { list-style: none; } .desc li { padding-left: 3.4mm; text-indent: -3.4mm; margin-bottom: 0.7mm; } .desc li::before { content: '– '; }
+  .desc b { color: var(--ink); }
+  .prev ~ .job .role { font-size: 9.2pt; margin-bottom: 0.4mm; }
 
+  .job > div:last-child { flex: 1; min-width: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; }
+  .row .per { margin: 0; }
   .cols { display: flex; gap: 9mm; }
   .cols > section:first-child { flex: 1; } .cols > section:last-child { flex: 1; }
-  .edu { margin-bottom: 2.0mm; }
+  .edu { margin-bottom: 1.5mm; }
   .edu .co { margin-bottom: 0.6mm; }
   .edu .role { margin-bottom: 0.4mm; }
   .sg { margin-bottom: 1.6mm; }
-  .sg-l { font-size: 6.2pt; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 1mm; }
-  .chips span { display: inline-block; background: var(--chip); border-radius: 10pt; padding: 0.4mm 2.2mm; margin: 0 1mm 1mm 0; font-size: 6.6pt; color: var(--ink); }
+  .sg-l { font-size: 7.2pt; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 1mm; }
+  .chips span { display: inline-block; background: var(--chip); border-radius: 10pt; padding: 0.4mm 2.2mm; margin: 0 1mm 1mm 0; font-size: 7.6pt; color: var(--ink); }
 </style>
 </head>
 <body>
@@ -77,65 +82,57 @@
 
 <section class="about">
   <div class="sh"><span class="n">01</span><h2>About</h2></div>
-  <p>Engineered UA creatives for <b>Cooking Fever</b> (800M+ downloads, 15M monthly players) and <b>Airplane Chefs</b> – Nordcurrent's global hits. I took each ad from concept to final video and A/B tested it across Tier-1 markets.</p>
-  <p>I build AI production pipelines: scripts and storyboards with LLMs, assets in Seedream / Flux Kontext, animation in Kling / Seedance, final polish in After Effects – so more concepts reach testing, faster.</p>
+  <p>I make video ads for mobile games, from concept and script to final video. Seven years on Nordcurrent's titles, including <b>Cooking Fever</b> (800M+ downloads). My AI pipelines doubled my output, so more concepts reached A/B testing.</p>
 </section>
 
 <section>
   <div class="sh"><span class="n">02</span><h2>Experience</h2></div>
 
   <div class="job">
-    <div class="meta"><div class="co">Nordcurrent</div><div class="per">2019 – 2026</div></div>
+    <div class="meta"><div class="co">Nordcurrent</div><div class="per">Jun 2019 – Nov 2026</div></div>
     <div><div class="role">Motion Designer</div>
-      <div class="desc">Produced UA creatives for Cooking Fever (800M+ downloads) and Airplane Chefs, from concept to final video. Rebuilt gameplay in After Effects from game assets. Ran hook and A/B tests across Tier-1 markets. Built node-based AI production pipelines: ad scripts, assets in Seedream / Flux Kontext, animation in Kling / Seedance, batch variations for testing.</div></div>
+      <div class="desc"><ul>
+        <li>Owned UA ads from concept to final video, as one of 4 motion designers who each worked independently.</li>
+        <li><b>3 unique concepts a month</b>, each in 2 lengths (15 s, 30 s) and 4 sizes: 24 files a month.</li>
+        <li><b>Doubled that to 6 concepts and 48 files</b> with AI pipelines: LLM scripts, assets in Seedream / Flux Kontext, animation in Kling / Seedance, finish in After Effects.</li>
+        <li>Ran hook and A/B tests across Tier-1 markets.</li>
+        <li>Rebuilt gameplay in After Effects from game assets.</li>
+        <li>Titles: Cooking Fever, Cooking Fever Duels, Airplane Chefs, Happy Clinic, Pocket Styler, Murder in the Alps, Murder by Choice, Sniper Arena.</li>
+      </ul></div></div>
   </div>
   <div class="job">
     <div class="meta"><div class="co">Self-employed</div><div class="per">2012 – Present</div></div>
     <div><div class="role">Motion &amp; Graphic Designer</div>
-      <div class="desc">Motion content, advertising graphics and digital asset production for various media platforms.</div></div>
+      <div class="desc">Motion content, advertising graphics and digital assets for various media.</div></div>
   </div>
   <div class="job">
     <div class="meta"><div class="co">Self-employed</div><div class="per">2009 – Present</div></div>
     <div><div class="role">DJ / Promoter</div>
-      <div class="desc">Creative music curation, production and end-to-end event promotion. Independent label work (Tru Thoughts, Brighton).</div></div>
+      <div class="desc">Music curation and event promotion. Label work (Tru Thoughts, Brighton).</div></div>
   </div>
 
   <div class="prev">– Previous</div>
-  <div class="job">
-    <div class="meta"><div class="co">Barbora Lietuva</div><div class="per">2015 – 2018</div></div>
-    <div><div class="role">Graphic Designer</div>
-      <div class="desc">High-conversion visual assets and email marketing for the largest digital retailer in the Baltics.</div></div>
+  <div class="job"><div class="meta"><div class="co">Barbora Lietuva</div></div><div><div class="row"><div class="role">Graphic Designer</div><div class="per">2015 – 2018</div></div>
+      <div class="desc">Visual assets and email marketing for the Baltics' largest digital retailer.</div></div>
   </div>
-  <div class="job">
-    <div class="meta"><div class="co">Mokesčių sufleris</div><div class="per">2014 – 2018</div></div>
-    <div><div class="role">Broadcast Engineer &amp; Video Editor</div>
-      <div class="desc">Live broadcast workflows for high-traffic events.</div></div>
-  </div>
-  <div class="job">
-    <div class="meta"><div class="co">LRT</div><div class="per">2014 – 2016</div></div>
-    <div><div class="role">Radio DJ</div>
-      <div class="desc">Produced and hosted “Tropical Soundclash” on LRT Opus.</div></div>
-  </div>
-  <div class="job">
-    <div class="meta"><div class="co">Barclays</div><div class="per">2011 – 2013</div></div>
-    <div><div class="role">IT Support Analyst</div>
-      <div class="desc">Hardware/software diagnostics, equipment deployment, 24/7 system stability.</div></div>
-  </div>
+  <div class="job"><div class="meta"><div class="co">Mokesčių sufleris</div></div><div><div class="row"><div class="role">Broadcast Engineer &amp; Video Editor</div><div class="per">2014 – 2018</div></div></div></div>
+  <div class="job"><div class="meta"><div class="co">LRT</div></div><div><div class="row"><div class="role">Radio DJ, “Tropical Soundclash” on LRT Opus</div><div class="per">2014 – 2016</div></div></div></div>
+  <div class="job"><div class="meta"><div class="co">Barclays</div></div><div><div class="row"><div class="role">IT Support Analyst</div><div class="per">2011 – 2013</div></div></div></div>
 </section>
 
 <div class="cols">
   <section>
     <div class="sh"><span class="n">03</span><h2>Education</h2></div>
-    <div class="edu"><div class="co">The Atomic Garden</div><div class="role">Creative Performance</div><div class="per">2026</div></div>
-    <div class="edu"><div class="co">Anthropic</div><div class="role">AI Fluency</div><div class="per">Foundations, Creative work · 2026</div></div>
-    <div class="edu"><div class="co">School of Motion</div><div class="role">Animation Bootcamp</div><div class="per">2024</div></div>
-    <div class="edu"><div class="co">freeCodeCamp</div><div class="role">Responsive Web Design</div><div class="per">2018</div></div>
-    <div class="sg" style="margin-top:3.4mm"><div class="sg-l">Tools</div><div class="chips"><span>After Effects</span><span>Photoshop</span><span>Magnific</span><span>Kling</span><span>Seedance</span><span>Seedream</span><span>Flux</span><span>Claude</span><span>Sensor Tower</span><span>AppLovin</span></div></div>
+    <div class="edu"><div class="row"><div class="co">The Atomic Garden</div><div class="per">2026</div></div><div class="role">Creative Performance</div></div>
+    <div class="edu"><div class="row"><div class="co">Anthropic</div><div class="per">2 courses · 2026</div></div><div class="role">AI Fluency</div></div>
+    <div class="edu"><div class="row"><div class="co">School of Motion</div><div class="per">2024</div></div><div class="role">Animation Bootcamp</div></div>
+    <div class="edu"><div class="row"><div class="co">freeCodeCamp</div><div class="per">2018</div></div><div class="role">Responsive Web Design</div></div>
+    <div class="sg" style="margin-top:3.4mm"><div class="sg-l">Tools</div><div class="chips"><span>After Effects</span><span>Photoshop</span><span>Unity (basic)</span><span>Magnific</span><span>Kling</span><span>Seedance</span><span>Seedream</span><span>Flux</span><span>Claude</span><span>Sensor Tower</span><span>AppLovin</span></div></div>
   </section>
   <section>
     <div class="sh"><span class="n">04</span><h2>Skills</h2></div>
     <div class="sg"><div class="sg-l">AI Production</div><div class="chips"><span>Gen-AI Assets</span><span>AI Animation</span><span>AI Video</span><span>Automation</span></div></div>
-    <div class="sg"><div class="sg-l">Motion &amp; Visual</div><div class="chips"><span>Motion Design</span><span>Hook Design</span></div></div>
+    <div class="sg"><div class="sg-l">Motion &amp; Visual</div><div class="chips"><span>Motion Design</span><span>Hook Design</span><span>Ad Scripts</span></div></div>
     <div class="sg"><div class="sg-l">Performance</div><div class="chips"><span>A/B Testing</span><span>CPI / ROAS</span></div></div>
     <div class="sg"><div class="sg-l">Culture</div><div class="chips"><span>Vinyl / Discogs</span><span>DJ / Music Curation</span></div></div>
     <div class="sg" style="margin-bottom:0"><div class="sg-l">Languages</div><div class="chips"><span>English – Full Professional</span><span>Lithuanian – Native</span><span>Russian – Native</span></div></div>
